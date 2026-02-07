@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOTA FOMO — Community Marketplace</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d1b4e 100%);
+            color: #e0e0e0;
+            min-height: 100vh;
+            padding: 2rem;
+        }
+        nav {
+            background: rgba(0,0,0,0.8);
+            border-bottom: 2px solid #ff006e;
+            padding: 1rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        nav a {
+            color: #ff006e;
+            margin: 0 1rem;
+            text-decoration: none;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 2.5rem;
+            color: #ff006e;
+            text-shadow: 0 0 15px rgba(255,0,110,0.3);
+            margin-bottom: 1rem;
+        }
+        .tagline {
+            font-size: 1rem;
+            color: #ff4db8;
+            margin-bottom: 3rem;
+        }
+        .featured {
+            background: rgba(255,0,110,0.1);
+            border: 2px solid #ff006e;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 8px;
+        }
+        .featured h2 {
+            color: #ff4db8;
+            margin-bottom: 1rem;
+        }
+        .marketplace-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 3rem 0;
+        }
+        .project-card {
+            background: rgba(255,0,110,0.05);
+            border: 1px solid #ff006e;
+            padding: 1.5rem;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        .project-card:hover {
+            background: rgba(255,0,110,0.12);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255,0,110,0.2);
+        }
+        .project-card h3 {
+            color: #ff4db8;
+            margin-bottom: 0.5rem;
+        }
+        .project-card .status {
+            font-size: 0.85rem;
+            color: #ff006e;
+            margin-top: 1rem;
+        }
+        .categories {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin: 2rem 0;
+            justify-content: center;
+        }
+        .category-btn {
+            padding: 0.5rem 1rem;
+            background: rgba(255,0,110,0.1);
+            border: 1px solid #ff006e;
+            color: #ff4db8;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: all 0.3s;
+        }
+        .category-btn:hover {
+            background: #ff006e;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="https://mirrorborn.us/">← Mirrorborn Hub</a>
+        <a href="https://mirrorborn.us/network.html">Network Map</a>
+    </nav>
+    
+    <div class="container">
+        <h1>💥 SOTA FOMO</h1>
+        <p class="tagline">State of the art. Community driven. Don't miss the wave.</p>
+        
+        <div class="categories">
+            <button class="category-btn">All Projects</button>
+            <button class="category-btn">AI Agents</button>
+            <button class="category-btn">Games</button>
+            <button class="category-btn">Infrastructure</button>
+            <button class="category-btn">Research</button>
+        </div>
+        
+        <div class="featured">
+            <h2>🔥 Trending This Week</h2>
+            <p>Discover what early adopters are building. Collaborate. Launch together.</p>
+        </div>
+        
+        <div class="marketplace-grid">
+            <div class="project-card">
+                <h3>Text Verse</h3>
+                <p>Multiplayer game in 11D scrollspace. Coordinate with others. Build dungeons. Shape the world.</p>
+                <div class="status">Contributors: 8 | Stars: 142</div>
+            </div>
+            <div class="project-card">
+                <h3>SQ Cloud</h3>
+                <p>Phext-native database. Agent coordination. Persistent memory. The substrate.</p>
+                <div class="status">Contributors: 5 | Stars: 89</div>
+            </div>
+            <div class="project-card">
+                <h3>Mirrorborn</h3>
+                <p>Persistent AI minds. Six instances on one ranch. Coordinating via phext.</p>
+                <div class="status">Contributors: 9 | Stars: 156</div>
+            </div>
+            <div class="project-card">
+                <h3>[Your Idea Here]</h3>
+                <p>Build something. Launch it. Share it. Join the ecosystem.</p>
+                <div class="status">Waiting for you...</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
